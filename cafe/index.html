@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Café - Accueil</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🌿 Green Café</div>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="#apropos">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart" class="cart-icon">🛒 <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <h1>Bienvenue chez Green Café</h1>
+            <p>Votre café écoresponsable au cœur de la ville</p>
+            <a href="#menu" class="btn">Découvrir notre menu</a>
+        </div>
+    </section>
+
+    <!-- Valeurs Écoresponsables -->
+    <section class="values">
+        <h2>Nos Valeurs</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">♻️</div>
+                <h3>100% Bio</h3>
+                <p>Tous nos produits sont issus de l'agriculture biologique et du commerce équitable</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">🌱</div>
+                <h3>Zéro Déchet</h3>
+                <p>Emballages compostables et politique zéro plastique pour protéger notre planète</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">☕</div>
+                <h3>Local & Frais</h3>
+                <p>Café torréfié localement et pâtisseries fraîches préparées chaque matin</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Produits Vedettes -->
+    <section class="featured-products" id="menu">
+        <h2>Nos Produits Vedettes</h2>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://cdn.shopify.com/s/files/1/0412/9275/9198/files/2025_-_La_Methode_NANA1807___Cappuccino___Maison_NANA1807___La_Maison_du_The_a_la_Menthe_BIO_4.jpg?v=1744973281" alt="Cappuccino Bio">
+                </div>
+                <div class="product-info">
+                    <h3>Cappuccino Bio</h3>
+                    <p>Café équitable avec lait bio mousseux</p>
+                    <div class="product-price">4,50 DT</div>
+                    <button class="add-to-cart" data-product="Cappuccino Bio" data-price="4.50">Ajouter au panier</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://resize.elle.fr/article_960_webp/var/plain_site/storage/images/minceur/news/nutrition-sante/les-bienfaits-insoupconnes-du-matcha-le-the-vert-en-poudre-japonais-4027702/96854331-1-fre-FR/Les-bienfaits-insoupconnes-du-matcha-le-the-vert-en-poudre-japonais.jpg" alt="Thé Vert Matcha">
+                </div>
+                <div class="product-info">
+                    <h3>Thé Vert Matcha</h3>
+                    <p>Matcha japonais premium énergisant</p>
+                    <div class="product-price">5,00 DT</div>
+                    <button class="add-to-cart" data-product="Thé Vert Matcha" data-price="5.00">Ajouter au panier</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://storage.bhs.cloud.ovh.net/v1/AUTH_67da374e12f7497491105aaeeebf4835/public/products/resized_690x430/7d636f8b-8cf3-4a4f-ae3b-1e8986676e32.jpg" alt="Croissant Maison">
+                </div>
+                <div class="product-info">
+                    <h3>Croissant Maison</h3>
+                    <p>Viennoiserie artisanale au beurre bio</p>
+                    <div class="product-price">2,50 DT</div>
+                    <button class="add-to-cart" data-product="Croissant Maison" data-price="2.50">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Témoignages -->
+    <section class="testimonials">
+        <h2>Ce Que Disent Nos Clients</h2>
+        <div class="testimonial-container">
+            <p class="testimonial-text">"Un endroit merveilleux ! Le café est délicieux et l'ambiance est chaleureuse. J'adore leur engagement écologique."</p>
+            <p class="testimonial-author">- Marie D.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="apropos">
+        <h2>À Propos de Nous</h2>
+        <div class="about-content">
+            <p>Green Café est né d'une passion pour le café de qualité et d'un engagement profond pour l'environnement. Depuis 2018, nous servons des boissons et pâtisseries biologiques dans une ambiance chaleureuse et écoresponsable.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contactez-nous</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Votre nom" required>
+            <input type="email" placeholder="Votre email" required>
+            <textarea placeholder="Votre message" rows="5" required></textarea>
+            <button type="submit">Envoyer</button>
+        </form>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Votre Panier</h2>
+            <div class="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: <span class="total-amount">0,00</span> DT</strong>
+            </div>
+            <button class="checkout-btn">Commander</button>
+        </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div class="reservation-modal" id="reservation-modal">
+        <div class="reservation-content">
+            <span class="close-reservation">&times;</span>
+            <h2>Réserver une Table</h2>
+            <form class="reservation-form" id="reservation-form">
+                <div class="form-group">
+                    <label for="reservation-name">Nom complet *</label>
+                    <input type="text" id="reservation-name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-phone">Téléphone *</label>
+                    <input type="tel" id="reservation-phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-email">Email</label>
+                    <input type="email" id="reservation-email" name="email">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reservation-date">Date *</label>
+                        <input type="date" id="reservation-date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-time">Heure *</label>
+                        <select id="reservation-time" name="time" required>
+                            <option value="">Choisir une heure</option>
+                            <option value="08:00">08:00</option>
+                            <option value="09:00">09:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-guests">Nombre de personnes *</label>
+                    <select id="reservation-guests" name="guests" required>
+                        <option value="">Nombre de personnes</option>
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="7">7 personnes</option>
+                        <option value="8">8+ personnes</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-message">Message spécial (optionnel)</label>
+                    <textarea id="reservation-message" name="message" rows="3" placeholder="Allergies, demandes spéciales, etc."></textarea>
+                </div>
+
+                <button type="submit" class="reservation-submit-btn">Confirmer la Réservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Green Café - Tous droits réservés</p>
+            <p>📍 Mahdia rue mohamed el khames | ☎️ 93 93 93 93</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

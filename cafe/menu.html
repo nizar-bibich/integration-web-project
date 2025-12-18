@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Café - Menu</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">🌿 Green Café</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="menu.html" class="active">Menu</a></li>
+                <li><a href="index.html#apropos">À Propos</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+                <li><a href="#cart" class="cart-icon">🛒 <span class="cart-count">0</span></a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <h1>Notre Menu</h1>
+        <p>Des produits bio et équitables pour tous les goûts</p>
+    </section>
+
+    <!-- Menu Sections -->
+    <div class="menu-section">
+        <!-- Cafés -->
+        <div class="menu-category">
+            <div class="category-header">
+                <div class="icon">☕</div>
+                <h2>Nos Cafés</h2>
+                <p class="category-description">Grains torréfiés localement, issus du commerce équitable</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Espresso</span>
+                        <span class="item-price">3,00 DT</span>
+                    </div>
+                    <p class="item-description">Café corsé et intense, parfait pour commencer la journée</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Espresso" data-price="3.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Cappuccino</span>
+                        <span class="item-price">4,50 DT</span>
+                    </div>
+                    <p class="item-description">Espresso onctueux avec lait bio mousseux</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Cappuccino" data-price="4.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Café Latte</span>
+                        <span class="item-price">4,50 DT</span>
+                    </div>
+                    <p class="item-description">Douceur du lait avec un shot d'espresso</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Café Latte" data-price="4.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Americano</span>
+                        <span class="item-price">3,50 DT</span>
+                    </div>
+                    <p class="item-description">Espresso allongé à l'eau chaude</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Americano" data-price="3.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Café Glacé</span>
+                        <span class="item-price">5,00 DT</span>
+                    </div>
+                    <p class="item-description">Café froid avec glaçons et lait d'amande</p>
+                    <span class="item-badge">VEGAN</span>
+                    <button class="add-to-cart" data-product="Café Glacé" data-price="5.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Mocha</span>
+                        <span class="item-price">5,50 DT</span>
+                    </div>
+                    <p class="item-description">Cappuccino au chocolat bio équitable</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Mocha" data-price="5.50">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Thés et Infusions -->
+        <div class="menu-category">
+            <div class="category-header">
+                <div class="icon">🍵</div>
+                <h2>Thés & Infusions</h2>
+                <p class="category-description">Sélection de thés biologiques et infusions naturelles</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Thé Vert Matcha</span>
+                        <span class="item-price">5,00 DT</span>
+                    </div>
+                    <p class="item-description">Matcha japonais premium, énergisant et antioxydant</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Thé Vert Matcha" data-price="5.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Thé Noir Earl Grey</span>
+                        <span class="item-price">3,50 DT</span>
+                    </div>
+                    <p class="item-description">Thé noir aromatisé à la bergamote</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Thé Noir Earl Grey" data-price="3.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Infusion Menthe</span>
+                        <span class="item-price">3,00 DT</span>
+                    </div>
+                    <p class="item-description">Menthe fraîche du jardin, digestive et rafraîchissante</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Infusion Menthe" data-price="3.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Rooibos Vanille</span>
+                        <span class="item-price">4,00 DT</span>
+                    </div>
+                    <p class="item-description">Infusion sans théine aux notes vanillées</p>
+                    <span class="item-badge">SANS CAFÉINE</span>
+                    <button class="add-to-cart" data-product="Rooibos Vanille" data-price="4.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Chaï Latte</span>
+                        <span class="item-price">4,50 DT</span>
+                    </div>
+                    <p class="item-description">Thé épicé avec lait mousseux et cannelle</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Chaï Latte" data-price="4.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Tisane Camomille</span>
+                        <span class="item-price">3,00 DT</span>
+                    </div>
+                    <p class="item-description">Infusion apaisante pour se détendre</p>
+                    <span class="item-badge">SANS CAFÉINE</span>
+                    <button class="add-to-cart" data-product="Tisane Camomille" data-price="3.00">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pâtisseries -->
+        <div class="menu-category">
+            <div class="category-header">
+                <div class="icon">🥐</div>
+                <h2>Pâtisseries Maison</h2>
+                <p class="category-description">Viennoiseries et gâteaux préparés chaque matin avec amour</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Croissant Beurre</span>
+                        <span class="item-price">2,50 DT</span>
+                    </div>
+                    <p class="item-description">Viennoiserie croustillante au beurre bio</p>
+                    <span class="item-badge">FAIT MAISON</span>
+                    <button class="add-to-cart" data-product="Croissant Beurre" data-price="2.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Pain au Chocolat</span>
+                        <span class="item-price">2,80 DT</span>
+                    </div>
+                    <p class="item-description">Avec chocolat noir 70% équitable</p>
+                    <span class="item-badge">FAIT MAISON</span>
+                    <button class="add-to-cart" data-product="Pain au Chocolat" data-price="2.80">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Muffin Myrtilles</span>
+                        <span class="item-price">3,50 DT</span>
+                    </div>
+                    <p class="item-description">Moelleux aux myrtilles bio</p>
+                    <span class="item-badge">VEGAN</span>
+                    <button class="add-to-cart" data-product="Muffin Myrtilles" data-price="3.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Cookie Pépites</span>
+                        <span class="item-price">3,00 DT</span>
+                    </div>
+                    <p class="item-description">Cookie croustillant au chocolat équitable</p>
+                    <span class="item-badge">FAIT MAISON</span>
+                    <button class="add-to-cart" data-product="Cookie Pépites" data-price="3.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Brownie</span>
+                        <span class="item-price">4,00 DT</span>
+                    </div>
+                    <p class="item-description">Fondant au chocolat noir intense</p>
+                    <span class="item-badge">SANS GLUTEN</span>
+                    <button class="add-to-cart" data-product="Brownie" data-price="4.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Tarte Citron</span>
+                        <span class="item-price">4,50 DT</span>
+                    </div>
+                    <p class="item-description">Tarte meringuée aux citrons bio</p>
+                    <span class="item-badge">FAIT MAISON</span>
+                    <button class="add-to-cart" data-product="Tarte Citron" data-price="4.50">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Snacks Salés -->
+        <div class="menu-category">
+            <div class="category-header">
+                <div class="icon">🥪</div>
+                <h2>Snacks Salés</h2>
+                <p class="category-description">Options salées pour une pause complète</p>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Sandwich Avocat</span>
+                        <span class="item-price">6,50 DT</span>
+                    </div>
+                    <p class="item-description">Pain complet, avocat, tomate, roquette</p>
+                    <span class="item-badge">VEGAN</span>
+                    <button class="add-to-cart" data-product="Sandwich Avocat" data-price="6.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Quiche Légumes</span>
+                        <span class="item-price">5,50 DT</span>
+                    </div>
+                    <p class="item-description">Quiche maison aux légumes de saison</p>
+                    <span class="item-badge">VÉGÉTARIEN</span>
+                    <button class="add-to-cart" data-product="Quiche Légumes" data-price="5.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Salade Buddha Bowl</span>
+                        <span class="item-price">8,00 DT</span>
+                    </div>
+                    <p class="item-description">Quinoa, légumes rôtis, avocat, graines</p>
+                    <span class="item-badge">VEGAN</span>
+                    <button class="add-to-cart" data-product="Salade Buddha Bowl" data-price="8.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Wrap Falafel</span>
+                        <span class="item-price">7,00 DT</span>
+                    </div>
+                    <p class="item-description">Galette complète, falafel, houmous, crudités</p>
+                    <span class="item-badge">VEGAN</span>
+                    <button class="add-to-cart" data-product="Wrap Falafel" data-price="7.00">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Soupe du Jour</span>
+                        <span class="item-price">4,50 DT</span>
+                    </div>
+                    <p class="item-description">Soupe maison avec légumes bio de saison</p>
+                    <span class="item-badge">FAIT MAISON</span>
+                    <button class="add-to-cart" data-product="Soupe du Jour" data-price="4.50">Ajouter au panier</button>
+                </div>
+                <div class="menu-item">
+                    <div class="item-header">
+                        <span class="item-name">Toast Saumon</span>
+                        <span class="item-price">7,50 DT</span>
+                    </div>
+                    <p class="item-description">Pain complet, saumon fumé, fromage frais</p>
+                    <span class="item-badge">BIO</span>
+                    <button class="add-to-cart" data-product="Toast Saumon" data-price="7.50">Ajouter au panier</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Special Offers -->
+    <section class="special-offers">
+        <h2>🌟 Offres Spéciales</h2>
+        <div class="offers-container">
+            <div class="offer-card">
+                <h3 class="offer-title">Formule Petit-Déjeuner</h3>
+                <p class="offer-description">Café + Croissant + Jus d'orange frais</p>
+                <div class="offer-price">7,00 DT</div>
+            </div>
+            <div class="offer-card">
+                <h3 class="offer-title">Formule Déjeuner</h3>
+                <p class="offer-description">Sandwich + Boisson + Dessert</p>
+                <div class="offer-price">12,00 DT</div>
+            </div>
+            <div class="offer-card">
+                <h3 class="offer-title">Happy Hour</h3>
+                <p class="offer-description">-20% sur tous les cafés de 14h à 16h</p>
+                <div class="offer-price">🕐</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart">
+        <div class="cart-content">
+            <span class="close-cart">&times;</span>
+            <h2>Votre Panier</h2>
+            <div class="cart-items"></div>
+            <div class="cart-total">
+                <strong>Total: <span class="total-amount">0,00</span> DT</strong>
+            </div>
+            <button class="checkout-btn">Commander</button>
+        </div>
+    </div>
+
+    <!-- Reservation Modal -->
+    <div class="reservation-modal" id="reservation-modal">
+        <div class="reservation-content">
+            <span class="close-reservation">&times;</span>
+            <h2>Réserver une Table</h2>
+            <form class="reservation-form" id="reservation-form">
+                <div class="form-group">
+                    <label for="reservation-name">Nom complet *</label>
+                    <input type="text" id="reservation-name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-phone">Téléphone *</label>
+                    <input type="tel" id="reservation-phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-email">Email</label>
+                    <input type="email" id="reservation-email" name="email">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="reservation-date">Date *</label>
+                        <input type="date" id="reservation-date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reservation-time">Heure *</label>
+                        <select id="reservation-time" name="time" required>
+                            <option value="">Choisir une heure</option>
+                            <option value="08:00">08:00</option>
+                            <option value="09:00">09:00</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-guests">Nombre de personnes *</label>
+                    <select id="reservation-guests" name="guests" required>
+                        <option value="">Nombre de personnes</option>
+                        <option value="1">1 personne</option>
+                        <option value="2">2 personnes</option>
+                        <option value="3">3 personnes</option>
+                        <option value="4">4 personnes</option>
+                        <option value="5">5 personnes</option>
+                        <option value="6">6 personnes</option>
+                        <option value="7">7 personnes</option>
+                        <option value="8">8+ personnes</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="reservation-message">Message spécial (optionnel)</label>
+                    <textarea id="reservation-message" name="message" rows="3" placeholder="Allergies, demandes spéciales, etc."></textarea>
+                </div>
+
+                <button type="submit" class="reservation-submit-btn">Confirmer la Réservation</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Green Café - Tous droits réservés</p>
+            <p>📍 Mahdia rue mohamed el khames | ☎️ 93 93 93 93</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

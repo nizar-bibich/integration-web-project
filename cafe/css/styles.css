@@ -1,0 +1,223 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; color: #333; line-height: 1.6; }
+
+/* Header & Navigation */
+header { background: #2D5016; padding: 1rem 0; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+nav { max-width: 1200px; margin: 0 auto; display: flex; justify-content: flex-end; align-items: center; padding: 0 2rem; }
+.logo { color: #F5E6D3; font-size: 3rem; font-weight: bold; margin: 0 auto 0 2rem; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { color: #F5E6D3; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+.nav-links a:hover { color: #7CB342; }
+
+/* Hamburger Menu */
+.hamburger { display: none; flex-direction: column; cursor: pointer; }
+.hamburger span { width: 25px; height: 3px; background: #F5E6D3; margin: 3px 0; transition: 0.3s; }
+
+/* Hero Section */
+.hero { min-height: 600px; height: 70vh; background: linear-gradient(rgba(45,80,22,0.4),rgba(45,80,22,0.4)),url('https://static.dezeen.com/uploads/2021/08/elgin-cafe-renesa-architecture-interior-india-restaurant_dezeen_2364_col_hero.jpg'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: flex-start; text-align: left; color: white; position: relative; padding: 0 4rem; }
+.hero-content h1 { font-size: 4rem; margin-bottom: 1.5rem; text-shadow: 3px 3px 6px rgba(0,0,0,0.7); max-width: 600px; }
+.hero-content p { font-size: 1.5rem; margin-bottom: 3rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); max-width: 500px; line-height: 1.4; }
+
+.btn, .add-to-cart { display: inline-block; padding: 0.8rem 2rem; background: #7CB342; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; transition: background-color 0.3s; border: none; cursor: pointer; }
+.btn:hover, .add-to-cart:hover { background: #689F38; }
+
+/* Values Section */
+.values { padding: 5rem 3rem; background: #F5E6D3; text-align: center; }
+.values h2 { color: #2D5016; font-size: 3rem; margin-bottom: 4rem; font-weight: 700; }
+.values-grid { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; }
+
+.value-card { background: white; padding: 3rem 2rem; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); transition: all 0.4s ease; border: 2px solid transparent; }
+.value-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.2); border-color: #7CB342; }
+.value-icon { font-size: 4rem; margin-bottom: 1.5rem; display: block; }
+.value-card h3 { color: #2D5016; margin-bottom: 1.5rem; font-size: 1.4rem; font-weight: 600; }
+
+/* Featured Products */
+.featured-products { padding: 6rem 3rem; max-width: 1400px; margin: 0 auto; }
+.featured-products h2 { color: #2D5016; font-size: 3.2rem; text-align: center; margin-bottom: 4rem; font-weight: 700; }
+.products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem; }
+
+.product-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.15); transition: all 0.4s ease; border: 2px solid transparent; }
+.product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.25); border-color: #7CB342; }
+.product-image { width: 100%; height: 250px; overflow: hidden; }
+.product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s ease; }
+.product-card:hover .product-image img { transform: scale(1.05); }
+.product-info { padding: 2rem; }
+.product-info h3 { color: #2D5016; margin-bottom: 0.5rem; }
+.product-info p { color: #666; margin-bottom: 1rem; }
+.product-price { color: #7CB342; font-size: 1.3rem; font-weight: bold; margin-bottom: 1rem; }
+
+
+/* Testimonials */
+.testimonials { padding: 4rem 2rem; background: #F5E6D3; }
+.testimonials h2 { color: #2D5016; font-size: 2.5rem; text-align: center; margin-bottom: 3rem; }
+.testimonial-container { max-width: 800px; margin: 0 auto; background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+.testimonial-text { font-style: italic; color: #666; font-size: 1.1rem; margin-bottom: 1rem; }
+.testimonial-author { color: #2D5016; font-weight: bold; }
+
+/* About Section */
+.about { padding: 4rem 2rem; max-width: 1200px; margin: 0 auto; }
+.about h2 { color: #2D5016; font-size: 2.5rem; text-align: center; margin-bottom: 3rem; }
+.about-content { text-align: center; font-size: 1.2rem; line-height: 1.8; }
+
+/* Contact Section */
+.contact { padding: 4rem 2rem; background: #F5E6D3; }
+.contact h2 { color: #2D5016; font-size: 2.5rem; text-align: center; margin-bottom: 3rem; }
+.contact-form { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+.contact-form input, .contact-form textarea { padding: 1rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1rem; }
+.contact-form button { padding: 1rem; background: #7CB342; color: white; border: none; border-radius: 5px; font-size: 1rem; cursor: pointer; transition: background-color 0.3s; }
+.contact-form button:hover { background: #689F38; }
+
+/* Cart Modal */
+.cart-modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); overflow-y: auto; }
+.cart-modal.open { display: flex; align-items: center; justify-content: center; }
+.cart-content { background: white; margin: 20px; padding: 20px; border: 1px solid #888; width: 80%; max-width: 500px; border-radius: 10px; position: relative; }
+.close-cart { position: absolute; top: 10px; right: 15px; font-size: 28px; font-weight: bold; cursor: pointer; }
+.cart-items { margin: 20px 0; }
+.cart-item { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #eee; }
+.cart-item button { background: #dc3545; color: white; border: none; padding: 5px 10px; border-radius: 3px; cursor: pointer; }
+.cart-total { text-align: right; margin: 20px 0; font-size: 1.2rem; }
+.checkout-btn { width: 100%; padding: 10px; background: #7CB342; color: white; border: none; border-radius: 5px; cursor: pointer; font-size: 1rem; }
+.checkout-btn:hover { background: #689F38; }
+
+/* Reservation Modal */
+.reservation-modal { display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); padding: 20px; box-sizing: border-box; }
+.reservation-modal.open { display: flex; align-items: center; justify-content: center; }
+.reservation-content { background: white; width: 100%; max-width: 600px; max-height: 90vh; padding: 30px; border-radius: 15px; position: relative; box-shadow: 0 10px 30px rgba(0,0,0,0.3); overflow-y: auto; box-sizing: border-box; }
+
+/* Prevent body scroll when modal is open */
+body.modal-open { overflow: hidden; }
+.close-reservation { position: absolute; top: 15px; right: 20px; font-size: 28px; font-weight: bold; cursor: pointer; color: #666; }
+.close-reservation:hover { color: #333; }
+.reservation-content h2 { color: #2D5016; text-align: center; margin-bottom: 30px; font-size: 2.2rem; font-weight: 700; }
+
+.reservation-form { display: flex; flex-direction: column; gap: 20px; }
+.form-group { display: flex; flex-direction: column; }
+.form-group label { color: #2D5016; font-weight: 600; margin-bottom: 8px; font-size: 1rem; }
+.form-group input, .form-group select, .form-group textarea {
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+    background: #fafafa;
+}
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #7CB342;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(124, 179, 66, 0.1);
+}
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 768px) {
+    .form-row { grid-template-columns: 1fr; gap: 15px; }
+}
+
+.reservation-submit-btn {
+    padding: 15px 30px;
+    background: #7CB342;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+    align-self: center;
+    min-width: 200px;
+}
+.reservation-submit-btn:hover { background: #689F38; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(124, 179, 66, 0.3); }
+
+/* Reservation Modal Responsive */
+@media (max-width: 768px) {
+    .reservation-modal { padding: 10px; }
+    .reservation-content { padding: 20px; max-height: 95vh; }
+    .reservation-content h2 { font-size: 1.8rem; margin-bottom: 20px; }
+    .form-row { grid-template-columns: 1fr; gap: 15px; }
+    .reservation-form { gap: 15px; }
+    .form-group input, .form-group select, .form-group textarea {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+    .reservation-submit-btn { padding: 12px 20px; font-size: 1rem; }
+}
+
+/* Cart Icon */
+.cart-icon { position: relative; cursor: pointer; }
+.cart-count { position: absolute; top: -8px; right: -8px; background: #dc3545; color: white; border-radius: 50%; padding: 2px 6px; font-size: 0.8rem; min-width: 18px; text-align: center; }
+
+/* Footer */
+footer { background: #2D5016; color: #F5E6D3; padding: 2rem; text-align: center; }
+.footer-content { max-width: 1200px; margin: 0 auto; }
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav { padding: 0 1rem; }
+    .logo { font-size: 2rem; margin-left: 1rem; }
+    .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #2D5016; flex-direction: column; padding: 1rem 0; gap: 1rem; }
+    .nav-links.active { display: flex; }
+    .hamburger { display: flex; }
+    .hero { padding: 0 2rem; justify-content: center; text-align: center; height: 500px; }
+    .hero-content h1 { font-size: 2.5rem; max-width: none; }
+    .hero-content p { font-size: 1.2rem; max-width: none; }
+    .values { padding: 3rem 1rem; }
+    .values h2, .featured-products h2, .testimonials h2 { font-size: 2.2rem; }
+    .products-grid, .values-grid { grid-template-columns: 1fr; gap: 2rem; }
+}
+
+/* Animations */
+@keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+.fade-in { animation: fadeIn 0.6s ease-out; }
+html { scroll-behavior: smooth; }
+
+/* Menu Page */
+.page-hero { background: linear-gradient(rgba(45,80,22,0.6),rgba(45,80,22,0.6)),url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200'); background-size: cover; background-position: center; padding: 8rem 4rem 6rem; text-align: center; color: white; min-height: 500px; display: flex; flex-direction: column; justify-content: center; }
+.page-hero h1 { font-size: 4rem; margin-bottom: 1.5rem; text-shadow: 3px 3px 6px rgba(0,0,0,0.7); font-weight: 700; }
+.page-hero p { font-size: 1.5rem; text-shadow: 2px 2px 4px rgba(0,0,0,0.6); max-width: 600px; margin: 0 auto; }
+
+.menu-section { max-width: 1400px; margin: 6rem auto; padding: 0 3rem; }
+.menu-category { background: white; border-radius: 15px; padding: 4rem 3rem; margin-bottom: 4rem; box-shadow: 0 8px 25px rgba(0,0,0,0.15); border: 2px solid transparent; transition: all 0.4s ease; }
+.menu-category:hover { border-color: #7CB342; box-shadow: 0 12px 35px rgba(0,0,0,0.2); }
+.category-header { text-align: center; margin-bottom: 4rem; padding-bottom: 2rem; border-bottom: 4px solid #7CB342; }
+.category-header h2 { color: #2D5016; font-size: 3rem; margin-bottom: 0.5rem; font-weight: 700; }
+.category-header .icon { font-size: 4rem; margin-bottom: 1rem; display: block; }
+.category-description { color: #666; font-style: italic; }
+
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 3rem; }
+.menu-item { padding: 2rem; border-left: 5px solid #7CB342; transition: all 0.4s ease; background: #f9f9f9; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+.menu-item:hover { transform: translateX(15px) translateY(-5px); box-shadow: -8px 8px 25px rgba(0,0,0,0.15); background: white; }
+.item-header { display: flex; justify-content: space-between; align-items: start; margin-bottom: 0.5rem; }
+.item-name { color: #2D5016; font-size: 1.3rem; font-weight: bold; }
+.item-description { color: #666; font-size: 0.95rem; line-height: 1.5; margin-bottom: 1rem; }
+.item-badge { display: inline-block; background: #7CB342; color: white; padding: 0.2rem 0.6rem; border-radius: 15px; font-size: 0.75rem; margin-top: 0.5rem; margin-right: 0.5rem; font-weight: bold; }
+
+/* Special Offers */
+.special-offers { background: #F5E6D3; padding: 5rem 3rem; margin: 6rem 0; }
+.special-offers h2 { text-align: center; color: #2D5016; font-size: 3.2rem; margin-bottom: 3rem; font-weight: 700; }
+.offers-container { max-width: 1400px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 3rem; }
+.offer-card { background: white; padding: 3rem 2rem; border-radius: 15px; box-shadow: 0 8px 20px rgba(0,0,0,0.15); text-align: center; border-top: 6px solid #7CB342; transition: all 0.4s ease; border: 2px solid transparent; }
+.offer-card:hover { transform: translateY(-10px); box-shadow: 0 15px 35px rgba(0,0,0,0.25); border-color: #7CB342; }
+.offer-title { color: #2D5016; font-size: 1.5rem; margin-bottom: 1rem; font-weight: bold; }
+.offer-description { color: #666; margin-bottom: 1rem; }
+.offer-price { color: #7CB342; font-size: 2rem; font-weight: bold; }
+
+.menu-item .add-to-cart { margin-top: 1rem; width: 100%; padding: 0.5rem; background: #7CB342; color: white; border: none; border-radius: 5px; cursor: pointer; transition: background-color 0.3s; font-size: 0.9rem; }
+.menu-item .add-to-cart:hover { background: #689F38; }
+
+/* Menu Page Responsive */
+@media (max-width: 768px) {
+    .page-hero { padding: 4rem 2rem; }
+    .page-hero h1 { font-size: 2.5rem; }
+    .page-hero p { font-size: 1.2rem; }
+    .menu-section { padding: 0 1rem; margin: 3rem auto; }
+    .menu-category { padding: 2rem 1.5rem; margin-bottom: 2rem; }
+    .category-header h2 { font-size: 2.2rem; }
+    .category-header .icon { font-size: 3rem; }
+    .menu-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .menu-item { padding: 1.5rem; }
+    .special-offers { padding: 3rem 1rem; margin: 3rem 0; }
+    .special-offers h2 { font-size: 2.2rem; }
+    .offers-container { grid-template-columns: 1fr; gap: 2rem; }
+    .offer-card { padding: 2rem 1.5rem; }
+}
